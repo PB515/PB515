@@ -1,6 +1,6 @@
 # Hi, I'm Purven
 
-I'm doing an MBA in Infrastructure Management at Adani University, focused on the energy sector. Before that I studied computer engineering and built web tools for real organisations.
+I'm doing an MBA in Infrastructure Management at Adani University, with energy as my strongest interest. Before that I studied computer engineering and built web tools for real organisations.
 
 ## Things I've built
 
